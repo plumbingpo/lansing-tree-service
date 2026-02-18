@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://lansingtreeguys.com/sitemap.xml
